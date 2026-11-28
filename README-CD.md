@@ -1,0 +1,1 @@
+ami-02fffd5f990bcc920 ubuntu
