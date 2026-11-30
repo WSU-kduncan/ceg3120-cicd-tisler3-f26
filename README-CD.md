@@ -45,4 +45,26 @@ No more sudo
 
 run some docker commands to make sure its running like docker hello world
 
+#### Testing
+
+pulling my image
+
+* docker pull cheesecakeischeesy/lb-site:latest
+
+running the container
+
+* docker run -d --name myapp -p 80:80 cheesecakeischeesy/lb-site:latest or docker run -it --rm -p 80:80 cheesecakeischeesy/lb-site:latest
+* -d means it runs in the background
+* --name myapp is the name of the running container
+* -p 80:80 mapping the ports
+* -it runs in foreground with terminal
+* When testing is over -d is easier to use since the site stays up in the background
+
+To see if its up use docker ps. This will show if its serving the web application
+
+#### Bash Script
+* line 1 removes the old container
+* line 2 pulls the newest container
+* line 3 runs the new container
+
 
