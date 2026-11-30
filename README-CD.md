@@ -63,8 +63,11 @@ running the container
 To see if its up use docker ps. This will show if its serving the web application
 
 #### Bash Script
-* line 1 removes the old container
-* line 2 pulls the newest container
-* line 3 runs the new container
+* line 4 removes the old container
+* line 5 pulls the newest container
+* line 6 runs the new container
+
+To test the script run docker ps to get the current container ID, then run the script and check the new container ID with docker ps. This proves a new container was run 
+* [deployment/refresh.sh](deployment/refresh.sh)
 
 
