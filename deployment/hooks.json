@@ -1,0 +1,39 @@
+[
+  {
+    "id": "redeploy",
+    "execute-command": "/home/ubuntu/deployment/refresh.sh",
+    "command-working-directory": "/home/ubuntu/deployment",
+    "trigger-rule": {
+      "and": [
+        {
+          "match": {
+            "type": "payload-hmac-sha256",
+            "secret": "b2729f11ab2a9fc87d0f761918b05ea6905bcfb3",
+            "parameter": { "source": "header", "name": "X-Hub-Signature-256" }
+          }
+        },
+        {
+          "match": {
+            "type": "value",
+            "value": "completed",
+            "parameter": { "source": "payload", "name": "action" }
+          }
+        },
+        {
+          "match": {
+            "type": "value",
+            "value": "Build and Push Workflow",
+            "parameter": { "source": "payload", "name": "workflow_run.name" }
+          }
+        },
+        {
+          "match": {
+            "type": "value",
+            "value": "success",
+            "parameter": { "source": "payload", "name": "workflow_run.conclusion" }
+          }
+        }
+      ]
+    }
+  }
+]
