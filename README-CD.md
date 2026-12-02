@@ -78,7 +78,12 @@ To test the script run docker ps to get the current container ID, then run the s
 
 * To install adnanh's webhook use sudo apt-get install -y webhook
 * you can verify it installed with webhook -version
-* 
+* The webhooks definition file consists of one hook. That hook id is "redeploy" which runs refresh.sh. It only runs if it passes four checks, a valid signature, an action is completed, the workflow is "Build and Push Workflow", it concludes in success.
+* To verify the file was loaded running webhook -hooks ~/deployment/hooks.json -verbose should show that it found 1 hook and that it loaded redeploy
+* To verify the received payload run journalctl -u webhook -f to watch incoming request live. After an accepted request you can use docker ps to show the new container.
+* [deployment/hooks.json](deployment/hooks.json)
 
 #### Configuring the webhook service
+
+*
 
