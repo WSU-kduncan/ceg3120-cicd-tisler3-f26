@@ -90,3 +90,26 @@ To test the script run docker ps to get the current container ID, then run the s
 * To verify the webhook service is capturing payloads and triggering bash script use systemctl status webhook to see what is active and enabled. journalctl -u webhook -f shows deliveries.
 * [deployment/webhook.service](deployment/webhook.service)
 
+## Part 3
+
+### Documentation
+
+#### Configuring a GitHub Webhook
+
+* In github going to your settings you can get to webhooks to set up your webhook.
+* make sure to give it your payload URL and your secret.
+* The event to use is workflow_runs so it only fires if the workflow is complete.
+* The workflow completes after the push is made, so if push was use for the event the workflow would not be checked for completion.
+* The release event is also bad to use because it does not check for workflow completion.
+* To verify the payload was delivered successfully check github webhooks for the green check, use journalctl -u webhook -n 30 --no-pager on your instance to see the incoming request, and docker ps to see the new container.
+* Any request outside of ip range will fail, so send a request outside of range to see it fail.
+
+#### Github webhooks vs Dockerhub webhooks
+
+* The event to sends a payload on github is workflow_run and on dockerhub it's when an image is pushed to the repo
+* Github verifies the sender with the secret you gave it, while dockerhub does not verify
+* Github is what I would use because it has got better features with the sender verification
+
+## Part 4
+
+### Documentation
