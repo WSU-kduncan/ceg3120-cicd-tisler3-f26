@@ -12,7 +12,7 @@
 
 ## Diagram
 
-* ![ddiagram](images/proj7diagram.png)
+* ![diagram](images/proj7diagram.png)
 
 ## Part 1
 
@@ -126,4 +126,30 @@ To test the script run docker ps to get the current container ID, then run the s
 
 ## Part 4
 
-### Documentation
+### Testing and Proof
+
+1. Instance and Security Group
+   * ![image1](images/instanceSG.png)
+2. Docker on the instance
+   * ![image2](images/DockerVersion.png)
+3. Site from your image
+   * ![imag3](images/Screenshot3(1).png)
+   * ![imag3](images/Screenshot3(2).png)
+4. Refresh script
+   * ![image4](images/Screenshot4.png)
+5. Restart behavior
+    * ![image5](images/Screenshot5.png)
+6. Hook loaded
+    * ![image6](images/Screenshot6.png)
+7. Service
+    * ![imag7](images/Screenshot7.png)
+8. Payload delivery
+    * ![image8](images/Screenshot8(1).png)
+    * ![image8](images/Screenshot8(2).png)
+    * ![image8](images/Screenshot8(3).png)
+9. Negative test
+    * ![image9](images/Screenshot9.png)
+10. End to end
+    * ![image10](images/Screenshot10(1).png)
+    * ![image10](images/Screenshot10(2).png)
+
