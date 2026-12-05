@@ -1,5 +1,19 @@
 # Project 7
 
+## Project Description
+* When I push a version tag to github, the workflow builds a new docker image and pushes it to ddockerhub. Then github pulls the new image to my instance and replaces the running container automatically.
+
+## Tools used
+* Github: Used to store the code and the workflow, also sends a webhook when the workflow finishes.
+* GitHub Actions:	Used to build the docker image and pushes it to dockerhub when a version tag is pushed.
+* DockerHub: Used to store the built image.
+* AWS EC2: Used to run the server that has the container.
+* Docker: Used to run the site in a container on the instance.
+
+## Diagram
+
+* 
+
 ## Part 1
 
 ### Documentation
