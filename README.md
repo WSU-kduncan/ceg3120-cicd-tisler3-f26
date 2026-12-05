@@ -9,4 +9,6 @@ Course work for CEG 3120 at Wright State University, Department of Computer Scie
 * deployment/: The files used on the instance. refresh.sh, hooks.json, and webhook.service.
 * images/: Screenshots and the diagram used in the documentation.
 * [README-CI.md](README-CI.md)	Continuous integration documentation.
-* [README-CD.md](README-CD.md)	Continuous deployment documentation
+* how the image is built and pushed to DockerHub with GitHub Actions, including the Docker setup, tagging, and workflow configuration.
+* [README-CD.md](README-CD.md)	Continuous deployment documentation.
+* how the image is deployed to the instance automatically, including the server setup, the refresh script, the webhook listener and service, the GitHub webhook.
