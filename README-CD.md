@@ -130,26 +130,37 @@ To test the script run docker ps to get the current container ID, then run the s
 
 1. Instance and Security Group
    * ![image1](images/instanceSG.png)
+   * This images shows the security group
 2. Docker on the instance
    * ![image2](images/DockerVersion.png)
+   * This image shows that docker is on the instance
 3. Site from your image
    * ![imag3](images/Screenshot3(1).png)
+   * this shows the container
    * ![imag3](images/Screenshot3(2).png)
+   * this shows the site is up
 4. Refresh script
    * ![image4](images/Screenshot4.png)
+   * this shows the before, the ran script, and the after 
 5. Restart behavior
     * ![image5](images/Screenshot5.png)
+    * this shows the container came back after reboot
 6. Hook loaded
     * ![image6](images/Screenshot6.png)
+    * this shows that it found the hook 
 7. Service
     * ![imag7](images/Screenshot7.png)
+    * this shows the service is active and enabled
 8. Payload delivery
     * ![image8](images/Screenshot8(1).png)
     * ![image8](images/Screenshot8(2).png)
     * ![image8](images/Screenshot8(3).png)
+    * these images show a successful delivery to my instance, and the webhook log shows the matching request from a github ip.
 9. Negative test
     * ![image9](images/Screenshot9.png)
+    * this shows a request with no valid signature was rejected
 10. End to end
     * ![image10](images/Screenshot10(1).png)
     * ![image10](images/Screenshot10(2).png)
+    * this shows after a new tag was pushed the webhook triggered and a new container is serving the page (see the before site image at #3)
 
