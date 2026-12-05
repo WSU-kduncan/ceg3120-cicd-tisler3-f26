@@ -12,7 +12,7 @@
 
 ## Diagram
 
-* 
+* ![ddiagram](images/proj7diagram.png)
 
 ## Part 1
 
